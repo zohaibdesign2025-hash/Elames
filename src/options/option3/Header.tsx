@@ -86,7 +86,7 @@ export function Option3Header({
           <img
             src={LOGOS.light}
             alt="ELAMES"
-            className="h-7 sm:h-8 w-auto object-contain"
+            className="h-8 sm:h-9 lg:h-10 w-auto object-contain"
           />
         </button>
 
