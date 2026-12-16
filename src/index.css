@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-poppins: "Poppins", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --elames-ivory: #FAF8F5;
+  --elames-white: #FFFFFF;
+  --elames-sand: #EFEBE3;
+  --elames-stone: #EAE5DC;
+  --elames-border: #E0DBD1;
+  --elames-primary: #25372F;
+  --elames-primary-deep: #18241E;
+  --elames-ink: #1A1E1C;
+  --elames-muted: #5D6460;
+  --elames-brass: #B69267;
+  --elames-brass-text: #755838;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--elames-ivory);
+  color: var(--elames-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.theme-option-1 {
+  font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+.theme-option-2 {
+  font-family: "Poppins", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+.theme-option-3 {
+  font-family: "Inter", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+html[lang="ar"] .theme-option-1,
+html[lang="ar"] .theme-option-2,
+html[lang="ar"] .theme-option-3 {
+  font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--elames-ivory);
+  color: var(--elames-ink);
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
